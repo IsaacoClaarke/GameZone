@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="pl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="GameZone – demonstracyjny portal o grach komputerowych">
+    <title>Dokumentacja projektu | GameZone</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-page="dokumentacja">
+    <div id="site-header"></div>
+    <main id="main" class="wrap docs">
+        <div class="breadcrumbs"><a href="index.html">Strona główna</a> / Dokumentacja projektu</div>
+        <div class="page-head"><span class="eyebrow">Projekt funkcjonalny · Lab. 5–6 ADI</span>
+            <h1 style="margin-top:14px">Dokumentacja projektu</h1>
+            <p>Struktura GameZone, makiety najważniejszych ekranów i opis nawigacji.</p>
+        </div>
+        <div class="doc-actions"><button class="btn secondary" id="print-doc">Drukuj / zapisz jako PDF</button><a
+                class="btn secondary" href="index.html">Zobacz projekt graficzny →</a></div>
+        <h2>1. Koncepcja budowy witryny</h2>
+        <p>GameZone to portal informacyjny dla graczy. Umożliwia znalezienie aktualności, recenzji, poradników i
+            materiałów dotyczących konkretnych gier. Głównym celem użytkownika jest szybkie dotarcie do interesującej
+            treści.</p>
+        <p><strong>21 widoków (20 wewnętrznych i strona główna):</strong> pięć działów menu, wyszukiwarka, dokumentacja,
+            osiem artykułów, pięć kart gier i strona główna. Zmiany filtrów nie są liczone jako osobne strony.
+            Maksymalna głębokość hierarchii: dwa poziomy poniżej strony głównej. Artykuły i karty gier mogą być osiągane
+            również bezpośrednio przez odnośniki.</p>
+        <div class="tree"><strong>Poziom 0 · Strona główna</strong>
+            <ul>
+                <li>Poziom 1 · Aktualności<ul>
+                        <li>Poziom 2 · Artykuły (4): aktualności, reportaże, zapowiedzi i aktualizacje</li>
+                    </ul>
+                </li>
+                <li>Poziom 1 · Recenzje<ul>
+                        <li>Poziom 2 · Recenzje (3)</li>
+                    </ul>
+                </li>
+                <li>Poziom 1 · Poradniki<ul>
+                        <li>Poziom 2 · Poradnik (1)</li>
+                    </ul>
+                </li>
+                <li>Poziom 1 · Gry<ul>
+                        <li>Poziom 2 · Karty gier (5), odnośniki do powiązanych materiałów</li>
+                    </ul>
+                </li>
+                <li>Poziom 1 · Kontakt</li>
+                <li>Poziom 1 · Wyszukiwanie</li>
+                <li>Poziom 1 · Dokumentacja projektu</li>
+            </ul>
+        </div>
+        <h2>2–3. Makiety funkcjonalne</h2>
+        <p>Czarno-białe schematy przedstawiają rozmieszczenie elementów bez docelowej kolorystyki, zdjęć i szczegółowej
+            typografii. Numeracja odpowiada legendom oraz charakterystyce poniżej.</p>
+        <div class="wire-grid">
+            <section class="wire">
+                <h3>Strona główna</h3>
+                <div class="wire-screen">
+                    <div class="wire-box "><b>1</b>Nagłówek i wyszukiwarka</div>
+                    <div class="wire-box big"><b>2</b>Wyróżniony artykuł</div>
+                    <div class="wire-split">
+                        <div>
+                            <div class="wire-box medium"><b>3</b>Najnowsze aktualności</div>
+                            <div class="wire-box medium"><b>5</b>Najnowsze recenzje</div>
+                        </div>
+                        <div class="wire-box "><b>4</b>Popularne artykuły i kategorie</div>
+                    </div>
+                    <div class="wire-box "><b>6</b>Stopka</div>
+                </div>
+                <h3 style="margin-top:12px">Legenda</h3>
+                <ol class="wire-legend">
+                    <li>Nagłówek i wyszukiwarka</li>
+                    <li>Wyróżniony artykuł</li>
+                    <li>Najnowsze aktualności</li>
+                    <li>Popularne artykuły i kategorie</li>
+                    <li>Najnowsze recenzje</li>
+                    <li>Stopka</li>
+                </ol>
+            </section>
+            <section class="wire">
+                <h3>Podstrona artykułu</h3>
+                <div class="wire-screen">
+                    <div class="wire-box "><b>1</b>Nagłówek i ścieżka nawigacji</div>
+                    <div class="wire-box "><b>2</b>Tytuł i metadane</div>
+                    <div class="wire-box medium"><b>3</b>Ilustracja artykułu</div>
+                    <div class="wire-box big"><b>4</b>Treść i przycisk powrotu</div>
+                    <div class="wire-box "><b>5</b>Powiązane artykuły</div>
+                    <div class="wire-box "><b>6</b>Stopka</div>
+                </div>
+                <h3 style="margin-top:12px">Legenda</h3>
+                <ol class="wire-legend">
+                    <li>Nagłówek i ścieżka nawigacji</li>
+                    <li>Tytuł i metadane</li>
+                    <li>Ilustracja artykułu</li>
+                    <li>Treść i przycisk powrotu</li>
+                    <li>Powiązane artykuły</li>
+                    <li>Stopka</li>
+                </ol>
+            </section>
+            <section class="wire">
+                <h3>Podstrona Aktualności</h3>
+                <div class="wire-screen">
+                    <div class="wire-box "><b>1</b>Nagłówek i ścieżka nawigacji</div>
+                    <div class="wire-box "><b>2</b>Nagłówek działu</div>
+                    <div class="wire-box "><b>3</b>Wyszukiwanie, filtry i sortowanie</div>
+                    <div class="wire-box big"><b>4</b>Lista artykułów</div>
+                    <div class="wire-box "><b>5</b>Stopka</div>
+                </div>
+                <h3 style="margin-top:12px">Legenda</h3>
+                <ol class="wire-legend">
+                    <li>Nagłówek i ścieżka nawigacji</li>
+                    <li>Nagłówek działu</li>
+                    <li>Wyszukiwanie, filtry i sortowanie</li>
+                    <li>Lista artykułów</li>
+                    <li>Stopka</li>
+                </ol>
+            </section>
+        </div>
+        <h3>2. Charakterystyka elementów strony głównej</h3>
+        <div class="table-scroll">
+            <table class="doc-table">
+                <thead>
+                    <tr>
+                        <th>Nr / element</th>
+                        <th>Cel</th>
+                        <th>Budowa</th>
+                        <th>Funkcja / informacje</th>
+                        <th>Powtarzalność</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1. Nagłówek i wyszukiwarka</td>
+                        <td>Ułatwienie identyfikacji serwisu i szybkiego dotarcia do treści.</td>
+                        <td>Logo, sześć odnośników, pole tekstowe i przycisk z lupą. Na telefonie menu rozwijane.</td>
+                        <td>Logo otwiera stronę główną; menu otwiera działy; wyszukiwanie zwraca artykuły i gry.</td>
+                        <td>Wspólny</td>
+                    </tr>
+                    <tr>
+                        <td>2. Wyróżniony artykuł</td>
+                        <td>Zwrócenie uwagi na wybrane materiały.</td>
+                        <td>Duża ilustracja, etykieta, tytuł, streszczenie, data, przycisk, strzałki i wskaźniki
+                            slajdów.</td>
+                        <td>Strzałki oraz wskaźniki zmieniają artykuł; przycisk otwiera pełny tekst. Bez automatycznej
+                            zmiany.</td>
+                        <td>Strona główna</td>
+                    </tr>
+                    <tr>
+                        <td>3. Najnowsze aktualności</td>
+                        <td>Prezentacja nowych materiałów.</td>
+                        <td>Trzy karty z grafiką, kategorią, metadanymi, tytułem, opisem i odnośnikiem.</td>
+                        <td>Kliknięcie karty otwiera artykuł; odnośnik do działu udostępnia pełną listę.</td>
+                        <td>Karty powtarzalne</td>
+                    </tr>
+                    <tr>
+                        <td>4. Popularne artykuły i kategorie</td>
+                        <td>Ułatwienie odkrywania materiałów i tematów.</td>
+                        <td>Panel z numerowanym rankingiem oraz etykietami kategorii.</td>
+                        <td>Ranking otwiera artykuły; etykiety prowadzą do odpowiedniego działu lub filtra. Ranking
+                            demonstracyjny, nie pomiar rzeczywisty.</td>
+                        <td>Strona główna</td>
+                    </tr>
+                    <tr>
+                        <td>5. Najnowsze recenzje</td>
+                        <td>Porównywanie ocen oraz zachęcanie do czytania.</td>
+                        <td>Trzy karty z grafiką, oceną liczbową, datą i krótkim opisem.</td>
+                        <td>Kliknięcie prowadzi do recenzji, a odnośnik do działu – do listy recenzji.</td>
+                        <td>Karty powtarzalne</td>
+                    </tr>
+                    <tr>
+                        <td>6. Stopka</td>
+                        <td>Dostęp do dodatkowych odnośników na końcu strony.</td>
+                        <td>Logo, krótki opis serwisu, dwie grupy linków i informacja o prototypie.</td>
+                        <td>Umożliwia przejście do działów, kontaktu i dokumentacji.</td>
+                        <td>Wspólna</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <h3>3.1. Charakterystyka podstrony artykułu</h3>
+        <div class="table-scroll">
+            <table class="doc-table">
+                <thead>
+                    <tr>
+                        <th>Nr / element</th>
+                        <th>Cel</th>
+                        <th>Budowa</th>
+                        <th>Funkcja / informacje</th>
+                        <th>Powtarzalność</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1. Nagłówek i ścieżka nawigacji</td>
+                        <td>Orientacja w serwisie.</td>
+                        <td>Wspólne menu i wyszukiwarka oraz ścieżka nawigacji.</td>
+                        <td>Powrót do strony głównej lub działu.</td>
+                        <td>Nagłówek ze strony głównej; ścieżka na podstronach</td>
+                    </tr>
+                    <tr>
+                        <td>2. Tytuł i metadane</td>
+                        <td>Identyfikacja materiału.</td>
+                        <td>Kategoria, tytuł, lead, autor, data i czas czytania.</td>
+                        <td>Ułatwiają ocenę tematu przed czytaniem.</td>
+                        <td>Tylko artykuł</td>
+                    </tr>
+                    <tr>
+                        <td>3. Ilustracja artykułu</td>
+                        <td>Wprowadzenie wizualne.</td>
+                        <td>Duża ilustracja z podpisem.</td>
+                        <td>Uzupełnia temat tekstu.</td>
+                        <td>Tylko artykuł</td>
+                    </tr>
+                    <tr>
+                        <td>4. Treść i przycisk powrotu</td>
+                        <td>Przekazanie informacji oraz powrót do działu.</td>
+                        <td>Śródtytuły, akapity, przyciski powrotu i karty gry.</td>
+                        <td>Czytanie tekstu oraz przejście do listy lub gry.</td>
+                        <td>Tylko artykuł</td>
+                    </tr>
+                    <tr>
+                        <td>5. Powiązane artykuły</td>
+                        <td>Zachęta do dalszego przeglądania.</td>
+                        <td>Trzy karty materiałów.</td>
+                        <td>Otwierają powiązane teksty.</td>
+                        <td>Karty jak na stronie głównej</td>
+                    </tr>
+                    <tr>
+                        <td>6. Stopka</td>
+                        <td>Dostęp do odnośników.</td>
+                        <td>Wspólna stopka.</td>
+                        <td>Przejście do działów, kontaktu, dokumentacji.</td>
+                        <td>Wspólna</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <h3>3.2. Charakterystyka podstrony Aktualności</h3>
+        <div class="table-scroll">
+            <table class="doc-table">
+                <thead>
+                    <tr>
+                        <th>Nr / element</th>
+                        <th>Cel</th>
+                        <th>Budowa</th>
+                        <th>Funkcja / informacje</th>
+                        <th>Powtarzalność</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1. Nagłówek i ścieżka nawigacji</td>
+                        <td>Orientacja w serwisie.</td>
+                        <td>Menu, wyszukiwarka i ścieżka nawigacji.</td>
+                        <td>Zmiana działu lub powrót na stronę główną.</td>
+                        <td>Nagłówek ze strony głównej; ścieżka na podstronach</td>
+                    </tr>
+                    <tr>
+                        <td>2. Nagłówek działu</td>
+                        <td>Określenie tematu listy.</td>
+                        <td>Tytuł i krótki opis.</td>
+                        <td>Informuje o rodzaju dostępnych materiałów.</td>
+                        <td>Nagłówki działów wewnętrznych</td>
+                    </tr>
+                    <tr>
+                        <td>3. Wyszukiwanie, filtry i sortowanie</td>
+                        <td>Ograniczenie liczby wyników.</td>
+                        <td>Pole tekstowe, wybór kategorii i kolejności, przycisk czyszczenia.</td>
+                        <td>Aktualizuje listę bez przeładowania strony.</td>
+                        <td>Podobne filtry w recenzjach i poradnikach</td>
+                    </tr>
+                    <tr>
+                        <td>4. Lista artykułów</td>
+                        <td>Przeglądanie aktualności.</td>
+                        <td>Karty w układzie listy z miniaturą, datą, tytułem, opisem i odnośnikiem.</td>
+                        <td>Otwiera pełny artykuł. Licznik informuje o liczbie wyników.</td>
+                        <td>Karty jak na stronie głównej</td>
+                    </tr>
+                    <tr>
+                        <td>5. Stopka</td>
+                        <td>Dostęp do dodatkowych odnośników.</td>
+                        <td>Wspólna stopka.</td>
+                        <td>Otwiera najważniejsze działy.</td>
+                        <td>Wspólna</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="doc-callout"><strong>Elementy wspólne:</strong> nagłówek, logo, menu, globalna wyszukiwarka i stopka
+            są obecne na wszystkich widokach. Podstrony mają dodatkowo ścieżkę nawigacji. Karty treści powtarzają
+            wzorzec znany ze strony głównej; na liście aktualności są rozmieszczone pionowo.</div>
+        <h2>4. Projekt graficzny strony głównej</h2>
+        <p>Docelowa strona główna wykorzystuje granatowe tło, niebieskie akcenty, jasną typografię, ilustracje i karty
+            treści. Layout dopasowuje się do szerokości ekranu: na urządzeniach mobilnych menu jest rozwijane, a karty
+            układają się w jednej kolumnie.</p>
+        <p><a class="btn" href="index.html">Otwórz gotową stronę główną →</a></p>
+        <h2>5. Nawigacja i założenia analityczne</h2>
+        <p>Użytkownik może przejść od strony głównej do działu, wybrać kategorię, zawęzić listę i otworzyć artykuł.
+            Alternatywą jest globalna wyszukiwarka lub bezpośrednie przejście z karty gry. Wyróżnione materiały,
+            recenzje i powiązane artykuły zachęcają do dalszego przeglądania.</p>
+        <div class="table-scroll">
+            <table class="doc-table">
+                <thead>
+                    <tr>
+                        <th>Planowany pomiar</th>
+                        <th>Cel analizy</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Wyświetlenia stron i źródła sesji</td>
+                        <td>Ocena popularności działów oraz kanałów pozyskania użytkowników.</td>
+                    </tr>
+                    <tr>
+                        <td>Kliknięcia wyróżnionego artykułu i kart</td>
+                        <td>Ocena skuteczności rozmieszczenia treści.</td>
+                    </tr>
+                    <tr>
+                        <td>Wyszukiwania, użycie filtrów, brak wyników</td>
+                        <td>Rozpoznanie potrzeb informacyjnych i problemów z nawigacją.</td>
+                    </tr>
+                    <tr>
+                        <td>Zaangażowanie, przewijanie, urządzenie</td>
+                        <td>Ocena czytelności i użyteczności na różnych ekranach.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p>Pomiar jest propozycją do przyszłego wdrożenia po spełnieniu wymagań prywatności. Prototyp nie zawiera
+            rzeczywistego śledzenia ani nie przesyła danych z formularza kontaktowego.</p>
+        <h2>6. Zakres prototypu</h2>
+        <p>Wersja demonstracyjna działa w HTML, CSS i JavaScript. Dane przykładowe są zapisane lokalnie, bez bazy
+            danych. Ranking i oceny są demonstracyjne. Formularz kontaktowy służy wyłącznie do sprawdzenia poprawności
+            wprowadzonych danych.</p><noscript>Włącz JavaScript, aby korzystać z prototypu GameZone.</noscript>
+    </main>
+    <div id="site-footer"></div>
+    <script src="js/data.js" defer></script>
+    <script src="js/app.js" defer></script>
+</body>
+
+</html>
